@@ -2,7 +2,7 @@
 
 A fan-made, browser-based IPL auction simulator. Pick the franchises you and your friends will represent, then run a live mock auction — Marquee sets, right-to-match, an auctioneer console with going-once/going-twice/sold/unsold, and online rooms for friends on different devices.
 
-**Live demo:** _add your Netlify/GitHub Pages link here_
+**Live demo:** [https://nikhil-vemula20.github.io/fan-ipl-auction-arena/](https://nikhil-vemula20.github.io/fan-ipl-auction-arena/)
 
 ## Features
 - Official 2027 retained squads, purses, and the 3 December auction list (282 players, 39 sets)
